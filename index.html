@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Mam'Khumalo ❤️</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background:
+                radial-gradient(circle at top left,
+                    rgba(255, 210, 40, 0.10),
+                    transparent 28%),
+                radial-gradient(circle at bottom right,
+                    rgba(255, 0, 0, 0.06),
+                    transparent 34%),
+                #fffaf3;
+
+            color: #e60000;
+            min-height: 100vh;
+        }
+
+        .page {
+            width: 92%;
+            max-width: 760px;
+            margin: auto;
+            padding: 40px 0 0;
+        }
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        .header {
+            text-align: center;
+            margin-bottom: 26px;
+        }
+
+        .top-heart {
+            font-size: 30px;
+            color: #ff0000;
+            margin-bottom: 4px;
+        }
+
+        .title {
+            font-family: "Brush Script MT", "Segoe Script", cursive;
+            font-size: clamp(54px, 11vw, 92px);
+            font-weight: 400;
+            color: #e60000;
+            line-height: 1;
+            margin-bottom: 16px;
+        }
+
+        .gold-heart {
+            color: #ffbf00;
+        }
+
+        .divider {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .divider-line {
+            height: 2px;
+            width: 90px;
+            background: #ffbf00;
+        }
+
+        .divider-heart {
+            color: #ff0000;
+            font-size: 20px;
+        }
+
+        .date {
+            letter-spacing: 6px;
+            font-size: 15px;
+            color: #e60000;
+            font-weight: bold;
+        }
+
+        /* =========================
+           PHOTO
+        ========================= */
+
+        .photo-container {
+            margin-top: 24px;
+            margin-bottom: 28px;
+        }
+
+        .photo {
+            width: 100%;
+            display: block;
+            border-radius: 24px;
+            border: 5px solid white;
+            box-shadow:
+                0 14px 35px rgba(70, 20, 20, 0.16);
+        }
+
+        /* =========================
+           CARDS
+        ========================= */
+
+        .card {
+            background: rgba(255, 255, 255, 0.94);
+            border-radius: 24px;
+            padding: 30px 25px;
+            margin-bottom: 23px;
+            text-align: center;
+            box-shadow:
+                0 12px 30px rgba(90, 40, 30, 0.10);
+            border: 1px solid rgba(255, 0, 0, 0.08);
+        }
+
+        .music-card {
+            background: linear-gradient(
+                135deg,
+                #fffdf6,
+                #fff4cf
+            );
+
+            border: 1px solid #ffd22e;
+        }
+
+        .card-icon {
+            font-size: 30px;
+            margin-bottom: 12px;
+            color: #ff0000;
+        }
+
+        .card-title {
+            font-size: clamp(22px, 5vw, 30px);
+            line-height: 1.35;
+            margin-bottom: 8px;
+            color: #e60000;
+        }
+
+        .card-subtitle {
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 24px;
+        }
+
+        /* =========================
+           BUTTONS
+        ========================= */
+
+        .button {
+            width: 100%;
+            max-width: 520px;
+            margin: auto;
+            min-height: 70px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+
+            padding: 16px 25px;
+            border-radius: 17px;
+
+            text-decoration: none;
+            font-size: 21px;
+            font-weight: bold;
+
+            transition:
+                transform 0.2s ease,
+                box-shadow 0.2s ease,
+                filter 0.2s ease;
+        }
+
+        .button:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.03);
+        }
+
+        .button:active {
+            transform: scale(0.98);
+        }
+
+        .voice-button {
+            background: #ff0000;
+            color: white;
+            box-shadow:
+                0 10px 25px rgba(255, 0, 0, 0.25);
+        }
+
+        .music-button {
+            background: #ffd000;
+            color: #e60000;
+            box-shadow:
+                0 10px 25px rgba(255, 208, 0, 0.28);
+        }
+
+        .play-circle {
+            width: 42px;
+            height: 42px;
+            min-width: 42px;
+
+            border-radius: 50%;
+            background: white;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            color: #ff0000;
+            font-size: 18px;
+        }
+
+        .music-circle {
+            color: #e60000;
+        }
+
+        .privacy-note {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            color: #888;
+            margin-top: 15px;
+        }
+
+        /* =========================
+           ENDING
+        ========================= */
+
+        .ending {
+            text-align: center;
+            padding: 16px 15px 48px;
+        }
+
+        .ending-text {
+            font-size: 19px;
+            line-height: 1.6;
+            margin-bottom: 10px;
+            color: #e60000;
+            font-weight: bold;
+        }
+
+        .love-text {
+            font-family: "Brush Script MT", "Segoe Script", cursive;
+            font-size: clamp(36px, 8vw, 55px);
+            color: #e60000;
+        }
+
+        .final-heart {
+            color: #ffbf00;
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        .footer {
+            height: 86px;
+
+            background: #ff0000;
+
+            border-top: 5px solid #ffd000;
+
+            border-radius:
+                50% 50% 0 0 /
+                38% 38% 0 0;
+        }
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media (max-width: 500px) {
+
+            .page {
+                width: 91%;
+                padding-top: 34px;
+            }
+
+            .card {
+                padding: 27px 18px;
+            }
+
+            .button {
+                font-size: 18px;
+                min-height: 64px;
+            }
+
+            .date {
+                letter-spacing: 4px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <!-- ========================
+         HEADER
+    ========================= -->
+
+    <header class="header">
+
+        <div class="top-heart">
+            ♡
+        </div>
+
+        <h1 class="title">
+            Mam'Khumalo<span class="gold-heart">♡</span>
+        </h1>
+
+        <div class="divider">
+
+            <span class="divider-line"></span>
+
+            <span class="divider-heart">♥</span>
+
+            <span class="divider-line"></span>
+
+        </div>
+
+        <div class="date">
+            06 — 07 AUGUST
+        </div>
+
+    </header>
+
+
+    <!-- ========================
+         PHOTO
+    ========================= -->
+
+    <section class="photo-container">
+
+        <img
+            src="our-photo.jpg"
+            alt="Our anniversary memories"
+            class="photo"
+        >
+
+    </section>
+
+
+    <!-- ========================
+         VOICE NOTE
+    ========================= -->
+
+    <section class="card">
+
+        <div class="card-icon">
+            ♡
+        </div>
+
+        <h2 class="card-title">
+            There are things I want you to hear in my voice...
+        </h2>
+
+        <p class="card-subtitle">
+            Put on your headphones and press play.
+        </p>
+
+        <a
+            class="button voice-button"
+            href="https://drive.google.com/file/d/1-fzAppYEnZt8Sgd0X9xfWuUnQbqkq74h/view?usp=drivesdk"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+
+            <span class="play-circle">
+                ▶
+            </span>
+
+            <span>
+                Play my message
+            </span>
+
+        </a>
+
+        <p class="privacy-note">
+            ♡ A message from me, just for you.
+        </p>
+
+    </section>
+
+
+    <!-- ========================
+         OUR SONG
+    ========================= -->
+
+    <section class="card music-card">
+
+        <div class="card-icon">
+            ♥
+        </div>
+
+        <h2 class="card-title">
+            And some things are better said with music.
+        </h2>
+
+        <p class="card-subtitle">
+            This one will always be ours.
+        </p>
+
+        <a
+            class="button music-button"
+            href="https://youtu.be/3fYRGpkuRnY?si=lpoEXVo1wO43VYES"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+
+            <span class="play-circle music-circle">
+                ♪
+            </span>
+
+            <span>
+                Our song
+            </span>
+
+        </a>
+
+        <p class="privacy-note">
+            ♡ Our song. Our moments. Our story.
+        </p>
+
+    </section>
+
+
+    <!-- ========================
+         FINAL MESSAGE
+    ========================= -->
+
+    <section class="ending">
+
+        <p class="ending-text">
+            Thank you for being my peace,
+            my joy, and my home.
+        </p>
+
+        <p class="love-text">
+            I love you endlessly.
+            <span class="final-heart">♡</span>
+        </p>
+
+    </section>
+
+</div>
+
+
+<footer class="footer"></footer>
+
+
+</body>
+
+</html>
